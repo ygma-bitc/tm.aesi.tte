@@ -1,0 +1,12 @@
+---
+description: Plan for reuse and simplicity before writing code
+alwaysApply: true
+---
+
+Before writing any code, first check how to reuse what exists and keep the change simple and easy to read.
+
+- Narrow the change to the actual requirement. Do not add extra branches or arguments for rare cases.
+- Keep one copy of a layout, UI block, or expression and vary it by parameters. Never copy a block to change one or two lines.
+- Reuse existing functions and helpers instead of writing parallel implementations. Search the package first.
+- Do not add defensive code, dependencies, or CSS the problem does not need.
+- Limit tests to the behavior the change guarantees.

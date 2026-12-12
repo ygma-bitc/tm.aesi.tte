@@ -1,0 +1,58 @@
+# R workspace and session files
+.RData
+.Rdata
+*.RData
+*.Rdata
+.Rda
+.Rhistory
+.Rapp.history
+
+# RStudio project user state
+.Rproj.user/
+
+# Generated documentation and check artifacts
+.Rcheck/
+*.tar.gz
+*.Rcheck/
+src/*.o
+src/*.so
+src/*.dll
+
+# macOS
+.DS_Store
+
+# testthat / coverage
+tests/testthat/_snaps/*new
+tests/testthat/Rplots.pdf
+coverage.*
+
+# Never commit clinical/transport datasets
+data-raw/*.xpt
+data-raw/*.sas7bdat
+data-raw/*.csv
+data-raw/*.xlsx
+data-raw/*.xls
+data-raw/*.rds
+data-raw/*.rda
+data-raw/*.parquet
+*.xpt
+*.sas7bdat
+*.sas7bcat
+*.rds
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.png
+*.rda
+*.parquet
+*.Rproj
+
+# Local drafts (not part of the package)
+docs/
+
+# Python venv and environment variables
+.venv/
+.env
+.env.*
+*.Renviron
