@@ -1237,8 +1237,7 @@ srv_t_aesi_tte <- function(id, data, tte_cat, ...) {
     resolved_cat <- teal.picks::picks_srv(
       id = "tte_cat",
       picks = tte_cat,
-      data = data,
-      clip_fixed = TRUE
+      data = data
     )
 
     iv <- shinyvalidate::InputValidator$new()
@@ -1432,10 +1431,7 @@ srv_t_aesi_tte <- function(id, data, tte_cat, ...) {
 #'
 #' Builds a [teal.picks::picks()] object that fixes the time-to-event dataset
 #' and restricts the column to `paramcd_var`, while letting the user choose one
-#' parameter code. Keeping `datasets()` fixed and `variables()` unfixed allows
-#' `teal.picks::picks_srv(..., clip_fixed = TRUE)` to omit the dataset name from
-#' the collapsed badge summary while retaining the key variable (`PARAMCD`) and
-#' showing the full dataset/variable context in the hover tooltip.
+#' parameter code.
 #'
 #' @param dataname (`character(1)`) Dataset name in `teal_data`. Must match
 #'   `tte_name` passed to [tm_t_aesi_tte()].
@@ -1464,7 +1460,7 @@ aesi_category_picks <- function(
   }
   teal.picks::picks(
     teal.picks::datasets(dataname, dataname, fixed = TRUE),
-    teal.picks::variables(paramcd_var, paramcd_var, multiple = FALSE, fixed = FALSE),
+    teal.picks::variables(paramcd_var, paramcd_var, multiple = FALSE, fixed = TRUE),
     do.call(teal.picks::values, value_args)
   )
 }
@@ -1475,7 +1471,7 @@ aesi_category_picks <- function(
 #' Interactive teal module for summarization of treatment-emergent adverse events
 #' (TEAEs) and time-to-first-event (TTE) outcomes by clinically defined
 #' categories (AESI flags and preferred-term baskets). Tables are built with
-#' [rtables](https://insightsengineering.github.io/rtables/) for exploratory
+#' [rtables](https://pharmaverse.github.io/rtables/) for exploratory
 #' clinical review.
 #'
 #' @section Configurable ADAE variables and graceful degradation:
@@ -1506,11 +1502,9 @@ aesi_category_picks <- function(
 #'
 #' @param label (`character(1)`) Module label shown in the teal UI.
 #' @param cat (`picks`) Category selector from [teal.picks::picks()], usually
-#'   built with [aesi_category_picks()]. The dataset is fixed (omitted from the
-#'   collapsed badge summary via `picks_srv(..., clip_fixed = TRUE)`),
-#'   `variables()` keeps the `PARAMCD` variable visible, and `values()` chooses
-#'   one parameter code. The dataset name must match `tte_name` and the variable
-#'   must match `paramcd_var`.
+#'   built with [aesi_category_picks()]. The dataset and `PARAMCD` variable are
+#'   fixed, and `values()` chooses one parameter code. The dataset name must
+#'   match `tte_name` and the variable must match `paramcd_var`.
 #' @param adsl_name (`character(1)`) Name of the ADSL dataset in `teal_data`.
 #' @param ae_name (`character(1)`) Name of the ADAE dataset in `teal_data`.
 #' @param tte_name (`character(1)`) Name of the ADAETTE dataset in `teal_data`.

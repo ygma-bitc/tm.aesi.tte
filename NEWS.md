@@ -3,9 +3,7 @@
 * Initial open-source release of `tm_t_aesi_tte()`, a 'teal' module for
   treatment-emergent adverse event (TEAE) and adverse event of special interest
   (AESI) time-to-event summary tables (T1–T5) built with 'rtables'.
-* Category selection uses `teal.picks` (`aesi_category_picks()`) with
-  `picks_srv(..., clip_fixed = TRUE)` so the collapsed badge omits the fixed
-  dataset name while keeping `PARAMCD` and full hover tooltip context.
+* Category selection uses `teal.picks` (`aesi_category_picks()`).
   `prep_aesi_tte_data()` and `build_aesi_tte_table()` are exported.
 * Configurable ADAE variables default to standard CDISC names (`AEOUT`,
   `AECONTRT`, `AEDUR_MON` with day-based `ADURN` fallback). Missing variables

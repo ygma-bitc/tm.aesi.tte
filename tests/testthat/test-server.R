@@ -58,28 +58,9 @@ test_that("server ignores a configured but absent T4 detail variable", {
   )
 })
 
-test_that("aesi_category_picks() clips fixed dataset name in summary while keeping variable info", {
-  skip_if_not_installed("teal.data")
-
+test_that("aesi_category_picks() fixes dataset and variable with single value selection", {
   cat_picks <- aesi_category_picks(choices = c("AESI01", "AESI05"), selected = "AESI01")
   expect_true(teal.picks::is_pick_fixed(cat_picks$datasets))
-  expect_false(teal.picks::is_pick_fixed(cat_picks$variables))
-
-  d <- make_synthetic_aesi_data()
-  td <- teal.data::teal_data(ADSL = d$ADSL, ADAE = d$ADAE, ADAETTE = d$ADAETTE)
-
-  shiny::testServer(
-    teal.picks::picks_srv,
-    args = list(id = "tte_cat", picks = cat_picks, data = shiny::reactive(td), clip_fixed = TRUE),
-    expr = {
-      html <- as.character(output$summary$html)
-      # Tooltip keeps the full dataset + variable context.
-      expect_match(html, "datasets: ADAETTE", fixed = TRUE)
-      expect_match(html, "variables: PARAMCD", fixed = TRUE)
-      # Collapsed badge body omits the fixed dataset name and keeps PARAMCD.
-      body <- sub("^<span[^>]*>(.*)</span>$", "\\1", html)
-      expect_match(body, "PARAMCD", fixed = TRUE)
-      expect_false(grepl("ADAETTE", body, fixed = TRUE))
-    }
-  )
+  expect_true(teal.picks::is_pick_fixed(cat_picks$variables))
+  expect_identical(cat_picks$values$selected, "AESI01")
 })

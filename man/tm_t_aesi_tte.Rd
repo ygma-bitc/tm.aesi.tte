@@ -51,11 +51,9 @@ tm_t_aesi_tte(
 \item{label}{(\code{character(1)}) Module label shown in the teal UI.}
 
 \item{cat}{(\code{picks}) Category selector from \code{\link[teal.picks:picks]{teal.picks::picks()}}, usually
-built with \code{\link[=aesi_category_picks]{aesi_category_picks()}}. The dataset is fixed (omitted from the
-collapsed badge summary via \code{picks_srv(..., clip_fixed = TRUE)}),
-\code{variables()} keeps the \code{PARAMCD} variable visible, and \code{values()} chooses
-one parameter code. The dataset name must match \code{tte_name} and the variable
-must match \code{paramcd_var}.}
+built with \code{\link[=aesi_category_picks]{aesi_category_picks()}}. The dataset and \code{PARAMCD} variable are
+fixed, and \code{values()} chooses one parameter code. The dataset name must
+match \code{tte_name} and the variable must match \code{paramcd_var}.}
 
 \item{adsl_name}{(\code{character(1)}) Name of the ADSL dataset in \code{teal_data}.}
 
@@ -170,7 +168,7 @@ A \code{teal} module object.
 Interactive teal module for summarization of treatment-emergent adverse events
 (TEAEs) and time-to-first-event (TTE) outcomes by clinically defined
 categories (AESI flags and preferred-term baskets). Tables are built with
-\href{https://insightsengineering.github.io/rtables/}{rtables} for exploratory
+\href{https://pharmaverse.github.io/rtables/}{rtables} for exploratory
 clinical review.
 }
 \section{Configurable ADAE variables and graceful degradation}{

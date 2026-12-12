@@ -31,10 +31,7 @@ A \code{picks} object.
 \description{
 Builds a \code{\link[teal.picks:picks]{teal.picks::picks()}} object that fixes the time-to-event dataset
 and restricts the column to \code{paramcd_var}, while letting the user choose one
-parameter code. Keeping \code{datasets()} fixed and \code{variables()} unfixed allows
-\code{teal.picks::picks_srv(..., clip_fixed = TRUE)} to omit the dataset name from
-the collapsed badge summary while retaining the key variable (\code{PARAMCD}) and
-showing the full dataset/variable context in the hover tooltip.
+parameter code.
 }
 \examples{
 aesi_category_picks(selected = "AESI01")

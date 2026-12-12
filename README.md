@@ -6,14 +6,14 @@
 [![pkgdown](https://github.com/ygma-bitc/tm.aesi.tte/actions/workflows/pkgdown.yaml/badge.svg)](https://github.com/ygma-bitc/tm.aesi.tte/actions/workflows/pkgdown.yaml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
 [![R](https://img.shields.io/badge/R-%3E%3D4.1-blue)](https://www.r-project.org/)
-[![teal](https://img.shields.io/badge/framework-teal-green)](https://insightsengineering.github.io/teal/)
+[![teal](https://img.shields.io/badge/framework-teal-green)](https://pharmaverse.github.io/teal/)
 [![CDISC ADaM](https://img.shields.io/badge/CDISC-ADaM-orange)](https://www.cdisc.org/standards/foundational/adam)
 
 ---
 
 ## Introduction
 
-`tm_t_aesi_tte` is an open-source [teal](https://insightsengineering.github.io/teal/) module for interactive summarization of treatment-emergent adverse events (TEAEs) and time-to-first-event (TTE) outcomes by adverse events of special interest (AESI) categories and preferred-term baskets.
+`tm_t_aesi_tte` is an open-source [teal](https://pharmaverse.github.io/teal/) module for interactive summarization of treatment-emergent adverse events (TEAEs) and time-to-first-event (TTE) outcomes by adverse events of special interest (AESI) categories and preferred-term baskets.
 
 The module follows a CDISC ADaM-style pattern:
 
@@ -22,7 +22,7 @@ The module follows a CDISC ADaM-style pattern:
 | `ADAE` | Event-level AESI flags (`AESI01FL`–`AESI08FL`) and related derivations |
 | `ADAETTE` | Time-to-first-event parameters (`PARAMCD` / `PARAM` / `AVAL` / `CNSR`) |
 
-Analysis tables are built with [rtables](https://insightsengineering.github.io/rtables/) and are designed for exploratory clinical review and open-source demonstration—not as a substitute for validated submission TFLs without local qualification.
+Analysis tables are built with [rtables](https://pharmaverse.github.io/rtables/) and are designed for exploratory clinical review and open-source demonstration—not as a substitute for validated submission TFLs without local qualification.
 
 ---
 
@@ -151,7 +151,7 @@ pak::pak("ygma-bitc/tm.aesi.tte")
 # pak::local_install(".")
 ```
 
-Core dependencies include the teal ecosystem (`teal`, `teal.data`, `teal.picks`, `teal.widgets`) and `rtables`. The interactive demo uses public **CDISC Pilot** ADaM XPTs in `data-raw/` (not committed). `haven` is needed to read those XPTs.
+Core dependencies are CRAN packages and include the teal ecosystem (`teal`, `teal.data`, `teal.picks`, `teal.widgets`) and `rtables`. The interactive demo uses public **CDISC Pilot** ADaM XPTs in `data-raw/` (not committed). `haven` is needed to read those XPTs.
 
 ### 2. Launch the demonstration app (CDISC Pilot)
 
@@ -323,4 +323,4 @@ are gitignored; unit tests use synthetic fixtures only.
 
 MIT licensed. Intended for contribution to the clinical open-source community (e.g. PHUSE script repository / working-group collaboration). Only synthetic data and public CDISC Pilot data are used in tests and demos.
 
-Contributions, issues, and alignment discussions with the [teal](https://github.com/insightsengineering/teal) and PHUSE open-source communities are welcome.
+Contributions, issues, and alignment discussions with the [teal](https://github.com/pharmaverse/teal) and PHUSE open-source communities are welcome.

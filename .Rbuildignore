@@ -17,6 +17,7 @@
 ^.*\.tar\.gz$
 ^\.Rcheck$
 ^revdep$
+^cran-comments\.md$
 ^Meta$
 ^doc$
 ^\.cursor$
