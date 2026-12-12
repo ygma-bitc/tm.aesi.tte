@@ -8,10 +8,7 @@
   adverse event of special interest (AESI) time-to-event summary tables
   (T1–T5) built with ‘rtables’.
 - Category selection uses `teal.picks`
-  ([`aesi_category_picks()`](https://ygma-bitc.github.io/tm.aesi.tte/reference/aesi_category_picks.md))
-  with `picks_srv(..., clip_fixed = TRUE)` so the collapsed badge omits
-  the fixed dataset name while keeping `PARAMCD` and full hover tooltip
-  context.
+  ([`aesi_category_picks()`](https://ygma-bitc.github.io/tm.aesi.tte/reference/aesi_category_picks.md)).
   [`prep_aesi_tte_data()`](https://ygma-bitc.github.io/tm.aesi.tte/reference/prep_aesi_tte_data.md)
   and
   [`build_aesi_tte_table()`](https://ygma-bitc.github.io/tm.aesi.tte/reference/build_aesi_tte_table.md)

@@ -43,7 +43,7 @@ clinical review."></head><body>
     <p>Interactive teal module for summarization of treatment-emergent adverse events
 (TEAEs) and time-to-first-event (TTE) outcomes by clinically defined
 categories (AESI flags and preferred-term baskets). Tables are built with
-<a href="https://insightsengineering.github.io/rtables/" class="external-link">rtables</a> for exploratory
+<a href="https://pharmaverse.github.io/rtables/" class="external-link">rtables</a> for exploratory
 clinical review.</p>
     </div>
 
@@ -102,12 +102,10 @@ clinical review.</p>
 
 
 <dt id="arg-cat">cat<a class="anchor" aria-label="anchor" href="#arg-cat"></a></dt>
-<dd><p>(<code>picks</code>) Category selector from <code><a href="https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html" class="external-link">teal.picks::picks()</a></code>, usually
-built with <code><a href="aesi_category_picks.html">aesi_category_picks()</a></code>. The dataset is fixed (omitted from the
-collapsed badge summary via <code>picks_srv(..., clip_fixed = TRUE)</code>),
-<code><a href="https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html" class="external-link">variables()</a></code> keeps the <code>PARAMCD</code> variable visible, and <code><a href="https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html" class="external-link">values()</a></code> chooses
-one parameter code. The dataset name must match <code>tte_name</code> and the variable
-must match <code>paramcd_var</code>.</p></dd>
+<dd><p>(<code>picks</code>) Category selector from <code><a href="https://rdrr.io/pkg/teal.picks/man/picks.html" class="external-link">teal.picks::picks()</a></code>, usually
+built with <code><a href="aesi_category_picks.html">aesi_category_picks()</a></code>. The dataset and <code>PARAMCD</code> variable are
+fixed, and <code><a href="https://rdrr.io/pkg/teal.picks/man/picks.html" class="external-link">values()</a></code> chooses one parameter code. The dataset name must
+match <code>tte_name</code> and the variable must match <code>paramcd_var</code>.</p></dd>
 
 
 <dt id="arg-adsl-name">adsl_name<a class="anchor" aria-label="anchor" href="#arg-adsl-name"></a></dt>

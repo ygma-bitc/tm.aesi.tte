@@ -1,16 +1,9 @@
 # Category selector for [`tm_t_aesi_tte()`](https://ygma-bitc.github.io/tm.aesi.tte/reference/tm_t_aesi_tte.md)
 
 Builds a
-[`teal.picks::picks()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
+[`teal.picks::picks()`](https://rdrr.io/pkg/teal.picks/man/picks.html)
 object that fixes the time-to-event dataset and restricts the column to
-`paramcd_var`, while letting the user choose one parameter code. Keeping
-[`datasets()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
-fixed and
-[`variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
-unfixed allows `teal.picks::picks_srv(..., clip_fixed = TRUE)` to omit
-the dataset name from the collapsed badge summary while retaining the
-key variable (`PARAMCD`) and showing the full dataset/variable context
-in the hover tooltip.
+`paramcd_var`, while letting the user choose one parameter code.
 
 ## Usage
 
@@ -41,7 +34,7 @@ aesi_category_picks(
 
   Parameter codes offered in the picker. A function is applied to the
   column by
-  [`teal.picks::values()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html);
+  [`teal.picks::values()`](https://rdrr.io/pkg/teal.picks/man/picks.html);
   the default keeps non-missing values. A character vector lists the
   codes explicitly.
 
@@ -66,7 +59,7 @@ aesi_category_picks(selected = "AESI01")
 #>    <variables>:
 #>      choices: PARAMCD
 #>      selected: PARAMCD
-#>      multiple=FALSE, ordered=FALSE, fixed=FALSE, allow-clear=FALSE
+#>      multiple=FALSE, ordered=FALSE, fixed=TRUE, allow-clear=FALSE
 #>    <values>:
 #>      choices: <fn>
 #>      selected: AESI01

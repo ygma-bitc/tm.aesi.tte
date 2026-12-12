@@ -46,12 +46,12 @@
 <div class="page-header"><h1 id="tm_t_aesi_tte">tm_t_aesi_tte<a class="anchor" aria-label="anchor" href="#tm_t_aesi_tte"></a>
 </h1></div>
 <p><strong>Interactive teal Module for Time-to-Event TEAE / AESI Summary Tables</strong></p>
-<p><a href="https://github.com/ygma-bitc/tm.aesi.tte/actions/workflows/R-CMD-check.yaml" class="external-link"><img src="https://github.com/ygma-bitc/tm.aesi.tte/actions/workflows/R-CMD-check.yaml/badge.svg" alt="R-CMD-check"></a> <a href="https://github.com/ygma-bitc/tm.aesi.tte/actions/workflows/pkgdown.yaml" class="external-link"><img src="https://github.com/ygma-bitc/tm.aesi.tte/actions/workflows/pkgdown.yaml/badge.svg" alt="pkgdown"></a> <a href="LICENSE.html"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a> <a href="https://www.r-project.org/" class="external-link"><img src="https://img.shields.io/badge/R-%3E%3D4.1-blue" alt="R"></a> <a href="https://insightsengineering.github.io/teal/" class="external-link"><img src="https://img.shields.io/badge/framework-teal-green" alt="teal"></a> <a href="https://www.cdisc.org/standards/foundational/adam" class="external-link"><img src="https://img.shields.io/badge/CDISC-ADaM-orange" alt="CDISC ADaM"></a></p>
+<p><a href="https://github.com/ygma-bitc/tm.aesi.tte/actions/workflows/R-CMD-check.yaml" class="external-link"><img src="https://github.com/ygma-bitc/tm.aesi.tte/actions/workflows/R-CMD-check.yaml/badge.svg" alt="R-CMD-check"></a> <a href="https://github.com/ygma-bitc/tm.aesi.tte/actions/workflows/pkgdown.yaml" class="external-link"><img src="https://github.com/ygma-bitc/tm.aesi.tte/actions/workflows/pkgdown.yaml/badge.svg" alt="pkgdown"></a> <a href="LICENSE.html"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a> <a href="https://www.r-project.org/" class="external-link"><img src="https://img.shields.io/badge/R-%3E%3D4.1-blue" alt="R"></a> <a href="https://pharmaverse.github.io/teal/" class="external-link"><img src="https://img.shields.io/badge/framework-teal-green" alt="teal"></a> <a href="https://www.cdisc.org/standards/foundational/adam" class="external-link"><img src="https://img.shields.io/badge/CDISC-ADaM-orange" alt="CDISC ADaM"></a></p>
 <hr>
 <div class="section level2">
 <h2 id="introduction">Introduction<a class="anchor" aria-label="anchor" href="#introduction"></a>
 </h2>
-<p><code>tm_t_aesi_tte</code> is an open-source <a href="https://insightsengineering.github.io/teal/" class="external-link">teal</a> module for interactive summarization of treatment-emergent adverse events (TEAEs) and time-to-first-event (TTE) outcomes by adverse events of special interest (AESI) categories and preferred-term baskets.</p>
+<p><code>tm_t_aesi_tte</code> is an open-source <a href="https://pharmaverse.github.io/teal/" class="external-link">teal</a> module for interactive summarization of treatment-emergent adverse events (TEAEs) and time-to-first-event (TTE) outcomes by adverse events of special interest (AESI) categories and preferred-term baskets.</p>
 <p>The module follows a CDISC ADaM-style pattern:</p>
 <table class="table">
 <colgroup>
@@ -73,7 +73,7 @@
 </tr>
 </tbody>
 </table>
-<p>Analysis tables are built with <a href="https://insightsengineering.github.io/rtables/" class="external-link">rtables</a> and are designed for exploratory clinical review and open-source demonstration—not as a substitute for validated submission TFLs without local qualification.</p>
+<p>Analysis tables are built with <a href="https://pharmaverse.github.io/rtables/" class="external-link">rtables</a> and are designed for exploratory clinical review and open-source demonstration—not as a substitute for validated submission TFLs without local qualification.</p>
 <hr>
 </div>
 <div class="section level2">
@@ -387,7 +387,7 @@
 <span></span>
 <span><span class="co"># Or, from a local checkout:</span></span>
 <span><span class="co"># pak::local_install(".")</span></span></code></pre></div>
-<p>Core dependencies include the teal ecosystem (<code>teal</code>, <code>teal.data</code>, <code>teal.picks</code>, <code>teal.widgets</code>) and <code>rtables</code>. The interactive demo uses public <strong>CDISC Pilot</strong> ADaM XPTs in <code>data-raw/</code> (not committed). <code>haven</code> is needed to read those XPTs.</p>
+<p>Core dependencies are CRAN packages and include the teal ecosystem (<code>teal</code>, <code>teal.data</code>, <code>teal.picks</code>, <code>teal.widgets</code>) and <code>rtables</code>. The interactive demo uses public <strong>CDISC Pilot</strong> ADaM XPTs in <code>data-raw/</code> (not committed). <code>haven</code> is needed to read those XPTs.</p>
 </div>
 <div class="section level3">
 <h3 id="id_2-launch-the-demonstration-app-cdisc-pilot">2. Launch the demonstration app (CDISC Pilot)<a class="anchor" aria-label="anchor" href="#id_2-launch-the-demonstration-app-cdisc-pilot"></a>
@@ -416,7 +416,7 @@
 <code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://haven.tidyverse.org" class="external-link">haven</a></span><span class="op">)</span></span>
 <span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://insightsengineering.github.io/teal/" class="external-link">teal</a></span><span class="op">)</span></span>
 <span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://insightsengineering.github.io/teal.data/" class="external-link">teal.data</a></span><span class="op">)</span></span>
-<span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/pharmaverse/teal.picks/" class="external-link">teal.picks</a></span><span class="op">)</span></span>
+<span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/insightsengineering/teal.picks/" class="external-link">teal.picks</a></span><span class="op">)</span></span>
 <span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/ygma-bitc/tm.aesi.tte" class="external-link">tm.aesi.tte</a></span><span class="op">)</span></span>
 <span></span>
 <span><span class="co"># Public CDISC Pilot XPTs in data-raw/ (gitignored; see download_cdisc_pilot.R)</span></span>
@@ -568,7 +568,7 @@ Layer 6  Entry point     tm_t_aesi_tte() → teal::module()</code></pre>
 <h2 id="license--contribution">License &amp; Contribution<a class="anchor" aria-label="anchor" href="#license--contribution"></a>
 </h2>
 <p>MIT licensed. Intended for contribution to the clinical open-source community (e.g. PHUSE script repository / working-group collaboration). Only synthetic data and public CDISC Pilot data are used in tests and demos.</p>
-<p>Contributions, issues, and alignment discussions with the <a href="https://github.com/insightsengineering/teal" class="external-link">teal</a> and PHUSE open-source communities are welcome.</p>
+<p>Contributions, issues, and alignment discussions with the <a href="https://github.com/pharmaverse/teal" class="external-link">teal</a> and PHUSE open-source communities are welcome.</p>
 </div>
 </div>
   </main><aside class="col-md-3"><div class="links">

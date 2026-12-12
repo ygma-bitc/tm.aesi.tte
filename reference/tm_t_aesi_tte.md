@@ -3,7 +3,7 @@
 Interactive teal module for summarization of treatment-emergent adverse
 events (TEAEs) and time-to-first-event (TTE) outcomes by clinically
 defined categories (AESI flags and preferred-term baskets). Tables are
-built with [rtables](https://insightsengineering.github.io/rtables/) for
+built with [rtables](https://pharmaverse.github.io/rtables/) for
 exploratory clinical review.
 
 ## Usage
@@ -62,16 +62,13 @@ tm_t_aesi_tte(
 - cat:
 
   (`picks`) Category selector from
-  [`teal.picks::picks()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html),
+  [`teal.picks::picks()`](https://rdrr.io/pkg/teal.picks/man/picks.html),
   usually built with
   [`aesi_category_picks()`](https://ygma-bitc.github.io/tm.aesi.tte/reference/aesi_category_picks.md).
-  The dataset is fixed (omitted from the collapsed badge summary via
-  `picks_srv(..., clip_fixed = TRUE)`),
-  [`variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
-  keeps the `PARAMCD` variable visible, and
-  [`values()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
-  chooses one parameter code. The dataset name must match `tte_name` and
-  the variable must match `paramcd_var`.
+  The dataset and `PARAMCD` variable are fixed, and
+  [`values()`](https://rdrr.io/pkg/teal.picks/man/picks.html) chooses
+  one parameter code. The dataset name must match `tte_name` and the
+  variable must match `paramcd_var`.
 
 - adsl_name:
 
