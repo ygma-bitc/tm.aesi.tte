@@ -50,6 +50,7 @@ data-raw/*.parquet
 
 # Local drafts (not part of the package)
 docs/
+pkgdown/
 
 # Python venv and environment variables
 .venv/

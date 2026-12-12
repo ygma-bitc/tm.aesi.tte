@@ -2,6 +2,8 @@
 
 **Interactive teal Module for Time-to-Event TEAE / AESI Summary Tables**
 
+[![R-CMD-check](https://github.com/ygma-bitc/tm.aesi.tte/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ygma-bitc/tm.aesi.tte/actions/workflows/R-CMD-check.yaml)
+[![pkgdown](https://github.com/ygma-bitc/tm.aesi.tte/actions/workflows/pkgdown.yaml/badge.svg)](https://github.com/ygma-bitc/tm.aesi.tte/actions/workflows/pkgdown.yaml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
 [![R](https://img.shields.io/badge/R-%3E%3D4.1-blue)](https://www.r-project.org/)
 [![teal](https://img.shields.io/badge/framework-teal-green)](https://insightsengineering.github.io/teal/)

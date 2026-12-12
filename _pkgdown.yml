@@ -1,0 +1,27 @@
+url: https://ygma-bitc.github.io/tm.aesi.tte/
+destination: pkgdown
+
+template:
+  bootstrap: 5
+
+navbar:
+  structure:
+    left: [reference, news]
+    right: [github]
+
+reference:
+  - title: Teal Modules
+    contents:
+      - tm_t_aesi_tte
+      - aesi_category_picks
+  - title: Data Preparation
+    contents:
+      - prep_aesi_tte_data
+      - default_aesi_event_categories
+      - default_param_to_aedecod
+  - title: Tables
+    contents:
+      - build_aesi_tte_table
+  - title: Synthetic Data
+    contents:
+      - make_synthetic_aesi_data

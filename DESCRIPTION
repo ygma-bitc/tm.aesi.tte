@@ -18,7 +18,7 @@ Description: Provides an open-source 'teal' module for interactive
     (Cox 1972) <doi:10.1111/j.2517-6161.1972.tb00899.x> and a log-rank p-value
     (Peto and Peto 1972) <doi:10.2307/2344317>.
 License: MIT + file LICENSE
-URL: https://github.com/ygma-bitc/tm.aesi.tte
+URL: https://github.com/ygma-bitc/tm.aesi.tte, https://ygma-bitc.github.io/tm.aesi.tte/
 BugReports: https://github.com/ygma-bitc/tm.aesi.tte/issues
 Depends:
     R (>= 4.1)
@@ -41,6 +41,7 @@ Imports:
 Suggests:
     haven,
     knitr,
+    pkgdown,
     pkgload,
     rmarkdown,
     shinytest2,

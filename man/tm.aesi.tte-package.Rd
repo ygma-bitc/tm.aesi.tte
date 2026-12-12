@@ -12,6 +12,7 @@ Provides an open-source 'teal' module for interactive summarization of treatment
 Useful links:
 \itemize{
   \item \url{https://github.com/ygma-bitc/tm.aesi.tte}
+  \item \url{https://ygma-bitc.github.io/tm.aesi.tte/}
   \item Report bugs at \url{https://github.com/ygma-bitc/tm.aesi.tte/issues}
 }
 
