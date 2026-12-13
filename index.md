@@ -5,7 +5,7 @@
 [![R-CMD-check](https://github.com/ygma-bitc/tm.aesi.tte/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ygma-bitc/tm.aesi.tte/actions/workflows/R-CMD-check.yaml)
 [![pkgdown](https://github.com/ygma-bitc/tm.aesi.tte/actions/workflows/pkgdown.yaml/badge.svg)](https://github.com/ygma-bitc/tm.aesi.tte/actions/workflows/pkgdown.yaml)
 [![License:
-MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://ygma-bitc.github.io/tm.aesi.tte/LICENSE.md)
+MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://ygma-bitc.github.io/tm.aesi.tte/LICENSE)
 [![R](https://img.shields.io/badge/R-%3E%3D4.1-blue)](https://www.r-project.org/)
 [![teal](https://img.shields.io/badge/framework-teal-green)](https://pharmaverse.github.io/teal/)
 [![CDISC

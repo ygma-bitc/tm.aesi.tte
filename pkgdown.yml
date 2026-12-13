@@ -2,7 +2,7 @@ pandoc: 3.8.3
 pkgdown: 2.2.1
 pkgdown_sha: ~
 articles: {}
-last_built: 2026-12-12T06:38Z
+last_built: 2026-12-13T00:09Z
 urls:
   reference: https://ygma-bitc.github.io/tm.aesi.tte/reference
   article: https://ygma-bitc.github.io/tm.aesi.tte/articles
